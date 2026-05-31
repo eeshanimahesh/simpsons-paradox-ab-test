@@ -84,8 +84,8 @@ This gives the correct causal estimate regardless of how users happened to be di
 ```
 simpsons_paradox/
 ├── simpsons_paradox_analysis.py     # Full analysis (6 sections)
-├── 01_simpsons_paradox.png          # Paradox visualization dashboard
-├── 02_stratified_workflow.png       # Wrong vs correct workflow
+├── simpsons_paradox_01.png          # Paradox visualization dashboard
+├── simpsons_paradox_02.png       # Wrong vs correct workflow
 └── README.md
 ```
 
@@ -110,8 +110,8 @@ python simpsons_paradox_analysis.py
 
 ## 📈 Visualizations
 
-![Simpson's Paradox Dashboard](01_simpsons_paradox.png)
-![Stratified Workflow](02_stratified_workflow.png)
+![Simpson's Paradox Dashboard](simpsons_paradox_01.png)
+![Stratified Workflow](simpsons_paradox_02.png)
 
 ---
 
